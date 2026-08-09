@@ -85,7 +85,7 @@ const CORRECT_PASSWORD = '27/08/12/11';
 const DRIVE_FOLDER = 'https://drive.google.com/drive/folders/1MjUwDFbaBksxyzQ3CFEhXPApyHnznWGJ';
 
 function unlock() {
-  const entered = document.getElementById("password").value;
+  const entered = document.getElementById("password").value.trim();
   const message = document.getElementById("message");
 
   if (entered === CORRECT_PASSWORD) {
