@@ -81,23 +81,24 @@
   </main>
 
 <script>
-const CORRECT_PASSWORD = '27/08/12/11';
-const DRIVE_FOLDER = 'https://drive.google.com/drive/folders/1MjUwDFbaBksxyzQ3CFEhXPApyHnznWGJ';
+const CORRECT_PASSWORD = "27/08/12/11";
+const DRIVE_FOLDER = "https://drive.google.com/drive/folders/1MjUwDFbaBksxyzQ3CFEhXPApyHnznWGJ";
 
 function unlock() {
-  const entered = document.getElementById("password").value.trim();
-  const message = document.getElementById("message");
+    const entered = document.getElementById("password").value.trim();
+    const message = document.getElementById("message");
 
-  if (entered === CORRECT_PASSWORD) {
-    message.style.color = "#bbf7d0";
-    message.textContent = "Access granted…";
-    setTimeout(() => {
-      window.location.href = DRIVE_FOLDER;
-    }, 300);
-  } else {
-    message.style.color = "#fecaca";
-    message.textContent = "Incorrect password. Please try again.";
-  }
+    if (entered === CORRECT_PASSWORD) {
+        message.style.color = "#bbf7d0";
+        message.textContent = "Access granted...";
+
+        setTimeout(() => {
+            window.location.href = DRIVE_FOLDER;
+        }, 300);
+    } else {
+        message.style.color = "#fecaca";
+        message.textContent = "Incorrect password. Please try again.";
+    }
 }
 </script>
 </body>
